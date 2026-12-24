@@ -11,6 +11,12 @@
 ### Removed
 
 ____
+## [v3.8.0] - 2026-12-24
+### Changed
+
+- Update focalizer to v3.8.0
+  - Fix parsing with invisible chars
+
 ## [v3.7.1] - 2026-11-24
 ### Changed
 
@@ -139,6 +145,7 @@ ____
 - Initial release
 
 ____
+[v3.8.0]:https://github.com/erykjj/refractor/releases/tag/v3.8.0
 [v3.7.1]:https://github.com/erykjj/refractor/releases/tag/v3.7.1
 [v3.7.0]:https://github.com/erykjj/refractor/releases/tag/v3.7.0
 [v3.6.1]:https://github.com/erykjj/refractor/releases/tag/v3.6.1
